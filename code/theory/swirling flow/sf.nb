@@ -1,0 +1,302 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     10363,        294]
+NotebookOptionsPosition[      9378,        270]
+NotebookOutlinePosition[      9771,        286]
+CellTagsIndexPosition[      9728,        283]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"ClearAll", "[", 
+   RowBox[{"g", ",", "h"}], "]"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"s", "=", "0"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"\[Zeta]far", "=", "20"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"eqs", " ", "=", " ", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        RowBox[{"h", "'''"}], "[", "\[Zeta]", "]"}], "+", 
+       RowBox[{
+        FractionBox["1", "2"], 
+        SuperscriptBox[
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"h", "''"}], "[", "\[Zeta]", "]"}], ")"}], "2"]}], "-", 
+       RowBox[{
+        RowBox[{"h", "[", "\[Zeta]", "]"}], " ", 
+        RowBox[{
+         RowBox[{"h", "''"}], "[", "\[Zeta]", "]"}]}], "-", 
+       RowBox[{"2", 
+        RowBox[{"g", "[", "\[Zeta]", "]"}]}], "+", 
+       RowBox[{"2", 
+        SuperscriptBox["s", "2"]}]}], "==", "0"}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        RowBox[{"g", "''"}], "[", "\[Zeta]", "]"}], "-", 
+       RowBox[{
+        RowBox[{"h", "[", "\[Zeta]", "]"}], 
+        RowBox[{
+         RowBox[{"g", "'"}], "[", "\[Zeta]", "]"}]}], "+", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"h", "'"}], "[", "\[Zeta]", "]"}], 
+        RowBox[{"g", "[", "\[Zeta]", "]"}]}]}], "==", "0"}]}], "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"bcs", "=", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"h", "[", "0", "]"}], "==", "0"}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"h", "'"}], "[", "0", "]"}], "==", "0"}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"h", "'"}], "[", "\[Zeta]far", "]"}], "==", "0"}], ",", 
+     RowBox[{
+      RowBox[{"g", "[", "0", "]"}], "==", "1"}], ",", 
+     RowBox[{
+      RowBox[{"g", "[", "\[Zeta]far", "]"}], "==", "s"}]}], "}"}]}], 
+  ";"}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.967599761332294*^9, 3.967599966564254*^9}, 
+   3.96760003792386*^9, {3.967600163036407*^9, 3.9676001670243397`*^9}, {
+   3.9676002005916443`*^9, 3.967600240199585*^9}},
+ CellLabel->"In[29]:=",ExpressionUUID->"62845309-69b0-4d08-a76c-67defcd776f1"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"sol", "=", 
+   RowBox[{"NDSolve", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"eqs", ",", "bcs"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"g", ",", "h"}], "}"}], ",", "\[Zeta]", ",", 
+     RowBox[{"InitialSeeding", "->", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"h", "[", "\[Zeta]", "]"}], "==", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "-", "s"}], ")"}], 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", 
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"-", "\[Zeta]"}]], "+", 
+            RowBox[{"\[Zeta]", " ", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"-", "\[Zeta]"}]]}]}], ")"}]}]}], ",", 
+        RowBox[{
+         RowBox[{"g", "[", "\[Zeta]", "]"}], "==", 
+         RowBox[{"s", "+", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "-", "s"}], ")"}], 
+           SuperscriptBox["\[ExponentialE]", 
+            RowBox[{"-", "\[Zeta]"}]]}]}]}]}], "}"}]}], ",", 
+     RowBox[{"Method", "->", 
+      RowBox[{"{", 
+       RowBox[{"\"\<FiniteElement\>\"", ",", 
+        RowBox[{"\"\<MeshOptions\>\"", "->", 
+         RowBox[{"MaxCellMeasure", "->", "0.001"}]}]}], "}"}]}]}], "]"}]}], 
+  ";"}]], "Input",
+ CellChangeTimes->{{3.96760005622571*^9, 3.967600059972733*^9}, 
+   3.9676001683924923`*^9, {3.9676002534893703`*^9, 3.967600259418166*^9}, {
+   3.967600351578734*^9, 3.9676004288076963`*^9}, {3.967600520453074*^9, 
+   3.967600619853643*^9}, {3.967600668010948*^9, 3.967600687092454*^9}},
+ CellLabel->"In[35]:=",ExpressionUUID->"d574d526-ddfd-4dc9-8806-462890e623b5"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolve`FEM`NumericalRegion", "femtemnbb", 
+   "\"The bounds for \\!\\(\\*RowBox[{\\\"FullRegion\\\", \\\"[\\\", \
+\\\"1\\\", \\\"]\\\"}]\\) are \\!\\(\\*RowBox[{\\\"{\\\", RowBox[{\\\"{\\\", \
+RowBox[{RowBox[{\\\"-\\\", \\\"\[Infinity]\\\"}], \\\",\\\", \
+\\\"\[Infinity]\\\"}], \\\"}\\\"}], \\\"}\\\"}]\\). Unless finite numeric \
+bounds are specified, the mesh generation will constrain the region to have \
+finite bounds.\"", 2, 35, 12, 23383826326942354414, "Local", 
+   "NDSolve`FEM`NumericalRegion"},
+  "MessageTemplate2",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{
+  3.967600171789356*^9, {3.967600202360962*^9, 3.967600259913793*^9}, {
+   3.967600586815675*^9, 3.967600610215074*^9}, 3.967600688031952*^9},
+ CellLabel->
+  "During evaluation of \
+In[35]:=",ExpressionUUID->"86e2adc7-c743-4bbc-9922-dc9b70faf455"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NDSolve", "femcmsd", 
+   "\"The spatial derivative order of the PDE may not exceed two.\"", 2, 35, 
+   13, 23383826326942354414, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{
+  3.967600171789356*^9, {3.967600202360962*^9, 3.967600259913793*^9}, {
+   3.967600586815675*^9, 3.967600610215074*^9}, 3.967600688123275*^9},
+ CellLabel->
+  "During evaluation of \
+In[35]:=",ExpressionUUID->"052030af-4fec-4214-abee-af7561c24c28"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["sol"], "Input",
+ CellChangeTimes->{{3.9676002612189503`*^9, 3.967600264709115*^9}},
+ CellLabel->"In[36]:=",ExpressionUUID->"3dd7c167-0d38-4ac7-b81b-bd3837ac3bc8"],
+
+Cell[BoxData[
+ RowBox[{"NDSolve", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", "2"}], " ", 
+          RowBox[{"g", "[", "\[Zeta]", "]"}]}], "-", 
+         RowBox[{
+          RowBox[{"h", "[", "\[Zeta]", "]"}], " ", 
+          RowBox[{
+           SuperscriptBox["h", "\[Prime]\[Prime]",
+            MultilineFunction->None], "[", "\[Zeta]", "]"}]}], "+", 
+         RowBox[{
+          FractionBox["1", "2"], " ", 
+          SuperscriptBox[
+           RowBox[{
+            SuperscriptBox["h", "\[Prime]\[Prime]",
+             MultilineFunction->None], "[", "\[Zeta]", "]"}], "2"]}], "+", 
+         RowBox[{
+          SuperscriptBox["h", 
+           TagBox[
+            RowBox[{"(", "3", ")"}],
+            Derivative],
+           MultilineFunction->None], "[", "\[Zeta]", "]"}]}], "\[Equal]", 
+        "0"}], ",", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", 
+           RowBox[{"h", "[", "\[Zeta]", "]"}]}], " ", 
+          RowBox[{
+           SuperscriptBox["g", "\[Prime]",
+            MultilineFunction->None], "[", "\[Zeta]", "]"}]}], "+", 
+         RowBox[{
+          RowBox[{"g", "[", "\[Zeta]", "]"}], " ", 
+          RowBox[{
+           SuperscriptBox["h", "\[Prime]",
+            MultilineFunction->None], "[", "\[Zeta]", "]"}]}], "+", 
+         RowBox[{
+          SuperscriptBox["g", "\[Prime]\[Prime]",
+           MultilineFunction->None], "[", "\[Zeta]", "]"}]}], "\[Equal]", 
+        "0"}]}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"h", "[", "0", "]"}], "\[Equal]", "0"}], ",", 
+       RowBox[{
+        RowBox[{
+         SuperscriptBox["h", "\[Prime]",
+          MultilineFunction->None], "[", "0", "]"}], "\[Equal]", "0"}], ",", 
+       RowBox[{
+        RowBox[{
+         SuperscriptBox["h", "\[Prime]",
+          MultilineFunction->None], "[", "20", "]"}], "\[Equal]", "0"}], ",", 
+       
+       RowBox[{
+        RowBox[{"g", "[", "0", "]"}], "\[Equal]", "1"}], ",", 
+       RowBox[{
+        RowBox[{"g", "[", "20", "]"}], "\[Equal]", "0"}]}], "}"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"g", ",", "h"}], "}"}], ",", "\[Zeta]", ",", 
+   RowBox[{"InitialSeeding", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"h", "[", "\[Zeta]", "]"}], "\[Equal]", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"-", "\[Zeta]"}]], "+", 
+        RowBox[{
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"-", "\[Zeta]"}]], " ", "\[Zeta]"}]}]}], ",", 
+      RowBox[{
+       RowBox[{"g", "[", "\[Zeta]", "]"}], "\[Equal]", 
+       SuperscriptBox["\[ExponentialE]", 
+        RowBox[{"-", "\[Zeta]"}]]}]}], "}"}]}], ",", 
+   RowBox[{"Method", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"\<\"FiniteElement\"\>", ",", 
+      RowBox[{"\<\"MeshOptions\"\>", "\[Rule]", 
+       RowBox[{"MaxCellMeasure", "\[Rule]", "0.001`"}]}]}], "}"}]}]}], 
+  "]"}]], "Output",
+ CellChangeTimes->{{3.9676002615602293`*^9, 3.967600264953534*^9}, 
+   3.967600714150008*^9},
+ CellLabel->"Out[36]=",ExpressionUUID->"fb08a5fc-3b75-4cf9-acff-3c0e0e9bb2f4"]
+}, Open  ]],
+
+Cell[BoxData["NDS"], "Input",
+ CellChangeTimes->{{3.967600271908743*^9, 
+  3.967600273213078*^9}},ExpressionUUID->"0aa42fca-6d6b-47fe-9da9-\
+4c739e2698dd"]
+},
+WindowSize->{808, 690},
+WindowMargins->{{308, Automatic}, {41, Automatic}},
+FrontEndVersion->"14.3 for Mac OS X ARM (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"7b4958b4-9263-4cee-aca0-f339f2184852"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 2150, 63, 219, "Input",ExpressionUUID->"62845309-69b0-4d08-a76c-67defcd776f1"],
+Cell[CellGroupData[{
+Cell[2729, 87, 1684, 43, 95, "Input",ExpressionUUID->"d574d526-ddfd-4dc9-8806-462890e623b5"],
+Cell[4416, 132, 862, 17, 53, "Message",ExpressionUUID->"86e2adc7-c743-4bbc-9922-dc9b70faf455"],
+Cell[5281, 151, 492, 12, 32, "Message",ExpressionUUID->"052030af-4fec-4214-abee-af7561c24c28"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5810, 168, 176, 2, 36, "Input",ExpressionUUID->"3dd7c167-0d38-4ac7-b81b-bd3837ac3bc8"],
+Cell[5989, 172, 3215, 90, 187, "Output",ExpressionUUID->"fb08a5fc-3b75-4cf9-acff-3c0e0e9bb2f4"]
+}, Open  ]],
+Cell[9219, 265, 155, 3, 36, "Input",ExpressionUUID->"0aa42fca-6d6b-47fe-9da9-4c739e2698dd"]
+}
+]
+*)
+

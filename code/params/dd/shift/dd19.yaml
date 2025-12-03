@@ -1,0 +1,35 @@
+---
+path: "/Volumes/sammy/river/piv/dd/dd19"
+folder: "shift_6"
+
+omega: 0.02
+Omega_t: 1.0
+spinup_min: -0.534
+framegap: 4
+brightness_threshold: 24
+pivc: PIVC4x
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+5:4"
+    ind_start: 25
+    ind_step: 24
+    ind_stop: 71570
+  mask:
+    strcrop: "215:1500, 920:2920"
+  piv0:
+    shape_crop_im0: [ 25,100 ]
+  fix:
+    correl_min: 0
+    threshold_diff_neighbour: 30
+  preproc:
+    im2im: piv_tools.preproc.ShiftAndMask
+    args_init: [-6, 25, 24, "dd19"]
+  multipass:
+    number: 1
+
+
+
+

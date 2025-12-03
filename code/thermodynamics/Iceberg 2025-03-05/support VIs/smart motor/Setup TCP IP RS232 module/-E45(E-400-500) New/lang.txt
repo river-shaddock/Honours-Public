@@ -1,0 +1,108 @@
+;语言文件格式为: 名称|中文|英文，竖线分割，逗号与分号为注释，///为换行 空行自动忽略
+lang_Main_Title|USR-TCP232-E45|USR-TCP232-E45
+lang_Menu_Device|设备(&D)|Device(&D)
+lang_Menu_SetUDPPort|配置端口|Search Port config
+lang_Menu_UsrPaswd|用户名密码设置|User config
+lang_Menu_Upgrade|固件升级|Firmware upgrade
+lang_Menu_Exit|退出|Exit
+lang_Menu_lang|English(&L)|中文(&L)
+lang_Menu_About|关于(&A)|About(&A)
+lang_Menu_UDPPort|搜索端口号：|Search Port:
+lang_grp_SearchList| 搜索列表 | Search List 
+lang_grp_BaseSave| 基础设置 | Base Save 
+lang_Lv_DevIP|设备IP|Device IP
+lang_Lv_DevName|设备名称|Device Name
+lang_Lv_MAC|MAC地址|MAC
+lang_Lv_Version|版本|Version
+lang_Btn_SearchDev|搜索设备|Search Device
+lang_Btn_OpenDev|打开网页|Open Device
+lang_Btn_ReadConfig|读取设置|Read Config
+lang_Btn_ReadTempConfig|读取临时配置|Read Temporary
+lang_Btn_Reset|设备复位|Device Reset
+lang_Btn_SaveConfig|储存设置|Save Config
+lang_Btn_Default|载入默认|Default Config
+lang_Btn_BaseSave|基础设置|Base Save
+lang_Btn_SaveCOM0|端口0设置|Save COM0
+lang_Btn_SaveCOM1|端口1设置|Save COM1
+lang_Btn_SaveCOM2|端口2设置|Save COM2
+lang_Lbl_UPNPPort|UPNP端口：|UPNP Port:
+lang_Lbl_HTTPPort|HTTP服务端口：|HTTP Port:
+lang_Lbl_DevID|设备ID：|Device ID:
+lang_Lbl_DevIDType|设备ID类型：|Device ID Type:
+lang_Lbl_UserName|用户名：|User Name:
+lang_Lbl_Password|密码：|Password:
+lang_Lbl_DevName|设备名称：|Device Name:
+lang_Lbl_MAC|用户MAC地址：|User MAC:
+lang_Lbl_IPType|IP地址类型：|IP Type:
+lang_Lbl_StaticIP|静态IP：|Static IP:
+lang_Lbl_Gateway|网关：|Gateway:
+lang_Lbl_SubnetMask|子网掩码：|SubnetMask:
+lang_Lbl_Baudrate|串口波特率：|Baudrate:
+lang_Lbl_PDS|校验/数据/停止：|Parity/Data/Stop:
+lang_Lbl_FlowControl|串口流控制：|FlowControl:
+lang_Lbl_LocalPort|本地端口：|Local Port:
+lang_Lbl_RemotePort|远程端口：|Remote Port:
+lang_Lbl_WorkMode|工作方式：|Work Mode:
+lang_Lbl_TCPSvrCount|TCP Server 连接数：|Server connect count:
+lang_Lbl_TCPSvrCountInfo|(1~4)|(1~4)
+lang_Lbl_TCPStyle|TCP Server 样式：|TCP Server style:
+lang_Lbl_ModbusTCP|ModbusTCP：|ModbusTCP:
+lang_Lbl_RemoteIP|目标IP/域名：|RemoteIP:
+lang_Lbl_TelnetTimeout|网络重连时间：|Telnet Timeout:
+lang_Lbl_PackTime|串口打包时间：|PackTime:
+lang_Lbl_PackLen|串口打包长度：|PackLen:
+lang_Chkbox_RFC22170|同步波特率(类RFC2217)|Synchronize baudrate(RFC2217 similar)
+lang_Lbl_InfoTimeOut|秒     (<256, 0为不使用)|s  (<256, 0 for no uses)
+lang_Lbl_InfoPackTime|毫秒 (<256, 0为不使用)|ms (<256, 0 for no uses)
+lang_Lbl_InfoPackLen|字节 (<1024, 0为不使用)|byte (<1024, 0 for no uses)
+lang_Cbb_DHCP|DHCP/动态IP|DHCP/Auto IP
+lang_Cbb_StaticIP|静态IP|Static IP
+lang_Cbb_Transparent|透明传输|Transparent transmission
+lang_Cbb_NoIDDiscard|按ID发送-无ID则丢弃|As ID(No ID discard)
+lang_Cbb_NoIDBroadcast|按ID发送-无ID则群发|As ID(No ID Broadcast)
+lang_Ts_Port0|  端口0  |  Port0  
+lang_Ts_Port1|  端口1  |  Port1  
+lang_Ts_Port2|  端口2  |  Port2  
+lang_About_Title|关于|About
+lang_About_Version|版本：|Version:
+lang_About_OK|确 认|OK
+lang_About_SoftName|名称：USR-TCP232-E45|Name:  USR-TCP232-E45
+lang_About_Description|说明：本程序由济南有人物联网技术有限公司设计提供，用于对USR-TCP232-E/-400/-500产品的配置。本软件使用免费。|Instruction:  This software is design by Jinan usr IOT Technology Co., Ltd.
+lang_About_Contact|联系我们：|Contact Us:
+lang_About_Website|http://www.usr.cn|http://en.usr.cn
+lang_About_Tel|0531-88826739|0531-88826739
+lang_About_Email|tec@usr.cn|tec@usr.cn
+lang_Log_Title|用户名密码设置|User config
+lang_Log_OK|确定|OK
+lang_Log_Cancel|取消|Cancel
+lang_Upgrade_Title|固件升级|Firmware Upgrade
+lang_Upgrade_grpClnt| 目标选择 |Select Client
+lang_Upgrade_grpFileName| 固件选择 |Select .bin file
+lang_Upgrade_btnProgram|升 级|Program
+lang_Upgrade_btnExit|退 出|Exit
+lang_Upgrade_lblClientIP|目标IP地址：|Client IP Address:
+lang_Upgrade_lblClientMAC|目标MAC地址：|Client MAC Address:
+lang_Hint_DevNum| 在线设备数：| On-line Device NUM:
+lang_Hint_ACK| 正确执行。| ACK.
+lang_Hint_CheckErr| 校验错误：| Check Error:
+lang_Hint_ReceiveOther| 接收未知数据：| Receive unknown:
+lang_Hint_PswdErr| 用户名密码错误！请重新输入。| UsrName or Password Error!
+lang_Hint_OtherErr| 其他错误。| Other Error.
+lang_Hint_OverTime| 接收超时！| Receive over time.
+lang_Hint_Sending| 数据已发送。| Data has been sent.
+lang_Hint_BeenRead| 数据读取完毕。| Data has been read.
+lang_Hint_Searching| 搜索在线设备...| Search online Device...
+lang_Hint_UDPPortChange| 搜索端口：| Search Port:
+lang_Hint_UDPPortInUse| 端口被占用！| Port In Use!
+lang_Hint_NoTarget| 请在搜索列表中选择模块。| Please select the module in the search list.
+lang_Hint_UpSearching| 搜索可升级设备...| Searching device...
+lang_Hint_UpReady| 已搜索到设备，发送升级请求...| Find Device,Ready to upgrade...
+lang_Hint_UpProgress| 升级进度...| Upgrade progress...
+lang_Hint_UpSuccess| 升级已完成，请恢复出厂默认。| Upgrade successful.please restore factory default.
+lang_Hint_UpNoClient| 未选择升级目标。| Please Select Client first.
+lang_Hint_UpNoFileName| 未选择升级文件。| Please Select .bin file first.
+lang_Hint_Upfailed| 固件升级失败，请联系厂家！| Upgrade failed!
+lang_Hint_UpTimeOut| 升级超时！| Upgrade time out!
+lang_Hint_UpPleaseUpgrade|本程序支持2002或更高版本，请先升级：设备->固件升级|This program supports version 2002 or higher, please upgrade first:Device->Firmware upgrade
+lang_Hint_UpNoSamNetwork|请先设置模块与计算机在同一网段，否则无法升级。|Please set the module and the computer on the same network segment, otherwise unable to upgrade.
+lang_Hint_VerIncompatible|本程序不支持2002以下版本配置，请先升级至2002或更高。|This program doesn't support version 2002, please upgrade firmware to 2002 or higher

@@ -1,0 +1,129 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      3618,        119]
+NotebookOptionsPosition[      2957,        100]
+NotebookOutlinePosition[      3349,        116]
+CellTagsIndexPosition[      3306,        113]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{"Clear", "[", 
+  RowBox[{"m", ",", "c"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"y", "[", "x_", "]"}], ":=", 
+   RowBox[{
+    RowBox[{"m", " ", "x"}], " ", "+", " ", "c"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"q", "[", "x_", "]"}], ":=", 
+   RowBox[{
+    RowBox[{"Sqrt", "[", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["m", "2"]}], "]"}], " ", "x"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"x", "[", "q_", "]"}], ":=", 
+   FractionBox["q", 
+    RowBox[{"Sqrt", "[", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["m", "2"]}], "]"}]]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"r", "[", "q_", "]"}], ":=", 
+  RowBox[{"Sqrt", "[", 
+   RowBox[{
+    SuperscriptBox[
+     RowBox[{"x", "[", "q", "]"}], "2"], "+", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"y", "[", 
+       RowBox[{"x", "[", "q", "]"}], "]"}], ")"}], "2"]}], "]"}]}]}], "Input",\
+
+ CellChangeTimes->{{3.956969941695593*^9, 3.956969967599594*^9}, {
+  3.956970185632168*^9, 3.956970204258396*^9}, {3.956970375892992*^9, 
+  3.956970472358585*^9}},
+ CellLabel->"In[15]:=",ExpressionUUID->"b1dd6b3e-3c89-4878-ae12-d3bb2c6ff40d"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"r", "[", "q", "]"}]], "Input",
+ CellChangeTimes->{{3.956970426616064*^9, 3.956970456324575*^9}},
+ CellLabel->"In[20]:=",ExpressionUUID->"ac3c1b44-7c4c-4e99-abbd-0915ac131165"],
+
+Cell[BoxData[
+ SqrtBox[
+  RowBox[{
+   FractionBox[
+    SuperscriptBox["q", "2"], 
+    RowBox[{"1", "+", 
+     SuperscriptBox["m", "2"]}]], "+", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"c", "+", 
+      FractionBox[
+       RowBox[{"m", " ", "q"}], 
+       SqrtBox[
+        RowBox[{"1", "+", 
+         SuperscriptBox["m", "2"]}]]]}], ")"}], "2"]}]]], "Output",
+ CellChangeTimes->{{3.956970456683021*^9, 3.956970474030414*^9}},
+ CellLabel->"Out[20]=",ExpressionUUID->"116c8f3c-588a-4883-9b03-da5201c7d691"]
+}, Open  ]],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"m", "=", 
+   FractionBox[
+    RowBox[{
+     RowBox[{"24", " ", 
+      RowBox[{"Sin", "[", 
+       RowBox[{"\[Pi]", "/", "12"}], "]"}]}], "-", "10"}], 
+    RowBox[{"24", " ", 
+     RowBox[{"Cos", "[", 
+      RowBox[{"\[Pi]", "/", "12"}], "]"}]}]]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"c", "=", "10"}], ";"}]}], "Input",ExpressionUUID->"5ddc8b93-9d5e-\
+48d7-8d6e-285d64512cec"]
+},
+WindowSize->{808, 747},
+WindowMargins->{{4, Automatic}, {Automatic, 4}},
+FrontEndVersion->"14.2 for Mac OS X ARM (64-bit) (March 16, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"6132c13d-bffb-4f9d-bffe-172da0a256d6"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 1213, 36, 172, "Input",ExpressionUUID->"b1dd6b3e-3c89-4878-ae12-d3bb2c6ff40d"],
+Cell[CellGroupData[{
+Cell[1792, 60, 199, 3, 36, "Input",ExpressionUUID->"ac3c1b44-7c4c-4e99-abbd-0915ac131165"],
+Cell[1994, 65, 513, 16, 70, "Output",ExpressionUUID->"116c8f3c-588a-4883-9b03-da5201c7d691"]
+}, Open  ]],
+Cell[2522, 84, 431, 14, 86, "Input",ExpressionUUID->"5ddc8b93-9d5e-48d7-8d6e-285d64512cec"]
+}
+]
+*)
+
+(* End of internal cache information *)
+

@@ -1,0 +1,26 @@
+---
+path: "/Volumes/sammy/river/piv/dd/dd03c"
+folder: "A"
+
+omega: 0.1
+Omega_t: 0.0
+spinup_min: 60
+framegap: 5
+brightness_threshold: 60
+pivc: PIV4z
+frame_beat_correction: [16,15,2,1]
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+6:5"
+    ind_start: 6
+    ind_step: 5
+    ind_stop: 7505
+  mask:
+    strcrop: "560:1700, 0:3840"
+
+
+
+

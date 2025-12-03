@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="flow_layers.svg"
+   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
+   inkscape:export-filename="flow_layers.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="3.2536177"
+     inkscape:cx="354.68211"
+     inkscape:cy="164.7397"
+     inkscape:window-width="1744"
+     inkscape:window-height="827"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="ArrowWideHeavy"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Wide, heavy arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         d="m 1,0 -3,3 h -2 l 3,-3 -3,-3 h 2 z"
+         id="path3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ArrowWideHeavy-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Wide, heavy arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         d="m 1,0 -3,3 h -2 l 3,-3 -3,-3 h 2 z"
+         id="path3-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ArrowWideHeavy-3-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Wide, heavy arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         d="m 1,0 -3,3 h -2 l 3,-3 -3,-3 h 2 z"
+         id="path3-2-7" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <ellipse
+       style="fill:#fdffe3;fill-opacity:1;stroke:#000000;stroke-width:0.999999;stroke-dasharray:none;stroke-opacity:1"
+       id="path1-2-7-7"
+       cx="68.875229"
+       cy="66.675217"
+       rx="46.45826"
+       ry="11.300261" />
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-dasharray:1, 0.5;stroke-opacity:1;stroke-dashoffset:0"
+       id="path1-9"
+       cx="68.875465"
+       cy="66.675217"
+       rx="27.387394"
+       ry="6.507895" />
+    <path
+       id="path1-2-7"
+       style="fill:#d7e8ff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+       d="M 41.487907 45.702637 L 41.487907 62.44425 A 27.387394 6.507895 0 0 0 68.875382 68.951864 A 27.387394 6.507895 0 0 0 96.262858 62.44425 L 96.262858 45.702637 L 41.487907 45.702637 z " />
+    <ellipse
+       style="fill:#d7e8ff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+       id="path1-2"
+       cx="68.875229"
+       cy="45.702496"
+       rx="27.387394"
+       ry="6.507895" />
+    <ellipse
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       cx="68.875229"
+       cy="41.461517"
+       rx="27.387394"
+       ry="6.507895" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#ArrowWideHeavy)"
+       d="m 81.457069,44.376757 c -8.492588,1.315755 -16.267491,1.076527 -21.41089,0.59807"
+       id="path2" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#ArrowWideHeavy-3)"
+       d="m 77.341556,63.423347 c -6.817993,0.717685 -10.526023,0.717685 -17.224403,0.119614"
+       id="path2-9"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#ArrowWideHeavy-3-3)"
+       d="m 75.420006,75.48833 c -6.817993,0.358844 -8.851429,0.23923 -15.430195,-0.239227"
+       id="path2-9-8"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;line-height:1.25;font-family:Palatino;-inkscape-font-specification:'Palatino, Normal';stroke-width:0.264583"
+       x="62.07962"
+       y="42.104095"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         x="62.07962"
+         y="42.104095">disc (Ω<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan8">d</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;line-height:1.25;font-family:Palatino;-inkscape-font-specification:'Palatino, Normal';stroke-width:0.264583"
+       x="104.94326"
+       y="44.637894"
+       id="text4-4"><tspan
+         sodipodi:role="line"
+         id="tspan4-6"
+         x="104.94326"
+         y="44.637894">disc boundary layer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;line-height:1.25;font-family:Palatino;-inkscape-font-specification:'Palatino, Normal';stroke-width:0.264583"
+       x="105.16237"
+       y="54.874958"
+       id="text4-4-8"><tspan
+         sodipodi:role="line"
+         id="tspan4-6-8"
+         x="105.16237"
+         y="54.874958">bottom boundary layer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;line-height:1.25;font-family:Palatino;-inkscape-font-specification:'Palatino, Normal';stroke-width:0.264583"
+       x="61.582306"
+       y="60.28368"
+       id="text4-5"><tspan
+         sodipodi:role="line"
+         id="tspan4-4"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="61.582306"
+         y="60.28368">core (Ω<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan6">c</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;line-height:1.25;font-family:Palatino;-inkscape-font-specification:'Palatino, Normal';stroke-width:0.264583"
+       x="55.461605"
+       y="84.444283"
+       id="text4-5-7"><tspan
+         sodipodi:role="line"
+         id="tspan4-4-8"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="55.461605"
+         y="84.444283">tank bottom (Ω<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7">t</tspan>)</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 96.262623,41.461517 h 2.673088 v 4.24112 h -2.672855"
+       id="path4"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 96.262626,62.470758 h 2.673091 v 4.203426 h -2.672858"
+       id="path4-5"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 98.935716,64.572469 107.28904,56.21915"
+       id="path5" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 98.935711,43.582076 h 4.728539"
+       id="path6" />
+  </g>
+</svg>

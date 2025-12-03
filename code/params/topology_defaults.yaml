@@ -1,0 +1,15 @@
+piv0:
+  shape_crop_im0: 200
+  nb_peaks_to_search: 2
+  particle_radius: 4
+  method_subpix: 2d_gaussian
+  grid:
+    overlap: 0.5
+multipass:
+  number: 2
+  coeff_zoom: 2
+  use_tps: False
+fix:
+  correl_min: 0.1
+  threshold_diff_neighbour: 5
+

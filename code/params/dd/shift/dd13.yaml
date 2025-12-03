@@ -1,0 +1,36 @@
+---
+path: "/Volumes/sammy/river/piv/dd/dd13"
+folder: "shift_14"
+
+omega: 0.05
+Omega_t: 1.0
+spinup_min: 45
+framegap: 4
+brightness_threshold: 12
+pivc: PIVC4x
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+5:4"
+    ind_start: 25
+    ind_step: 24
+    ind_stop: 15460
+  mask:
+    strcrop: "225:1500, 920:2920"
+  piv0:
+    shape_crop_im0: [ 25,100 ]
+  fix:
+    correl_min: 0
+    threshold_diff_neighbour: 30
+  preproc:
+    im2im: piv_tools.preproc.ShiftAndMask
+    args_init: [-14, 25, 24, "dd13"]
+  multipass:
+    number: 1
+    
+
+
+
+

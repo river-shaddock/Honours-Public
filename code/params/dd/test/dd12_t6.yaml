@@ -1,0 +1,35 @@
+---
+path: "/Volumes/sammy/river/piv/dd/dd12"
+folder: "t6_threshold_diff_30_25x100_1pass"
+
+omega: 0.1
+Omega_t: 1.0
+spinup_min: 70
+framegap: 4
+brightness_threshold: 14
+pivc: PIVC4x
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+5:4"
+    ind_start: 25
+    ind_step: 24
+    ind_stop: 10000
+  mask:
+    strcrop: "230:1500, 920:2920"
+  piv0:
+    shape_crop_im0: [ 25,100 ]
+  fix:
+    correl_min: 0
+    threshold_diff_neighbour: 30
+  preproc:
+    im2im: piv_tools.preproc.ShiftAndMask
+    args_init: [-30, 25, 24, "dd12"]
+  multipass:
+    number: 1
+
+
+
+

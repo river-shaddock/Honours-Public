@@ -1,0 +1,29 @@
+---
+path: "/Volumes/sammy/river/piv/exp/exp302"
+folder: "no_subpix"
+
+omega: 0.05
+Omega_t: 0.2
+spinup_min: 10
+framegap: 4
+brightness_threshold: 6
+pivc: PIV4x
+
+subtract_background: False
+correl_threshold: 0.6
+
+topology:
+  series:
+    str_subset: "i:i+5:4"
+    ind_start: 25
+    ind_step: 24
+    ind_stop: 1000
+  mask:
+    strcrop: "250:1500, 1000:2840"
+  piv0:
+    shape_crop_im0: [ 50,50 ]
+    method_subpix: no_subpix
+
+
+
+

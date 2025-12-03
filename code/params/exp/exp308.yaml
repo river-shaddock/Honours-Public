@@ -1,0 +1,36 @@
+---
+path: "/Volumes/sammy/river/piv/exp/exp308"
+folder: "shift_14"
+
+omega: 0.1
+Omega_t: 1.0
+spinup_min: 9
+framegap: 12
+brightness_threshold: 6
+pivc: PIVC6
+correl_threshold: 0.5
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+3:2"
+    ind_start: 48
+    ind_step: 25
+    ind_stop: 30100
+  mask:
+    strcrop: "370:1300, 920:2920"
+  piv0:
+    shape_crop_im0: [ 25,100 ]
+  fix:
+    correl_min: 0
+    threshold_diff_neighbour: 30
+  preproc:
+    im2im: piv_tools.preproc.Shift
+    args_init: [-14, 48, 25]
+  multipass:
+    number: 1
+
+
+
+

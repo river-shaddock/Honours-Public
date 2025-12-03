@@ -1,0 +1,27 @@
+---
+path: "/Volumes/sammy/river/piv/dd/dd19"
+folder: "B"
+
+omega: 0.02
+Omega_t: 1.0
+spinup_min: -0.534
+framegap: 4
+brightness_threshold: 6
+pivc: PIVC4x
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+5:4"
+    ind_start: 25
+    ind_step: 24
+    ind_stop: 71570
+  mask:
+    strcrop: "215:1500, 0:3840"
+  piv0:
+    shape_crop_im0: [ 100,400 ]
+
+
+
+

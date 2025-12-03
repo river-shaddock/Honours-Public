@@ -1,0 +1,1 @@
+TR = stlread("/Volumes/sammy/river/photogrammetry/exp200.0/exp200.0.stl");

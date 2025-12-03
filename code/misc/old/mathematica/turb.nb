@@ -1,0 +1,81 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      2210,         71]
+NotebookOptionsPosition[      1736,         54]
+NotebookOutlinePosition[      2128,         70]
+CellTagsIndexPosition[      2085,         67]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"U", "=", "0.1"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"L", "=", "500"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"\[CapitalOmega]", "=", 
+   RowBox[{"2", 
+    RowBox[{"Pi", "/", 
+     RowBox[{"(", 
+      RowBox[{"3600", "*", "24"}], ")"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"\[Phi]", "=", 
+   RowBox[{"74", " ", "Degree"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"f", "=", 
+   RowBox[{"2", " ", "\[CapitalOmega]", " ", 
+    RowBox[{"Sin", "[", "\[Phi]", "]"}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{"Ro", "=", 
+  FractionBox["U", 
+   RowBox[{"L", " ", "f"}]]}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.9496129112525167`*^9, 3.949612960640141*^9}, {
+  3.9496130018178253`*^9, 3.949613027321308*^9}, {3.94961306248995*^9, 
+  3.949613100225265*^9}},
+ CellLabel->"In[7]:=",ExpressionUUID->"d154eb49-5499-4cb7-b44b-2d7a37350c65"],
+
+Cell[BoxData["1.4305144105130467`"], "Output",
+ CellChangeTimes->{{3.9496130949386473`*^9, 3.949613100539432*^9}},
+ CellLabel->"Out[12]=",ExpressionUUID->"3db385e5-f73d-462f-bc76-fa2d1e81bc2d"]
+}, Open  ]]
+},
+WindowSize->{808, 747},
+WindowMargins->{{29, Automatic}, {0, Automatic}},
+FrontEndVersion->"14.1 for Mac OS X ARM (64-bit) (July 16, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"d7163862-9469-4ed7-a500-100b770733e9"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 948, 25, 210, "Input",ExpressionUUID->"d154eb49-5499-4cb7-b44b-2d7a37350c65"],
+Cell[1527, 49, 193, 2, 57, "Output",ExpressionUUID->"3db385e5-f73d-462f-bc76-fa2d1e81bc2d"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

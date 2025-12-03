@@ -1,0 +1,7 @@
+git clone https://git.ffmpeg.org/ffmpeg.git ffmpeg
+cd ffmpeg
+./configure --enable-decklink --extra-cflags="-I$HOME/BlackmagicSDK/Mac/include" \
+            --extra-ldflags="-L$HOME/BlackmagicSDK/Mac/lib" \
+            --enable-nonfree --enable-gpl
+Ffm
+sudo make install

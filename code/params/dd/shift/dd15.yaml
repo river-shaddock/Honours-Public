@@ -1,0 +1,35 @@
+---
+path: "/Volumes/sammy/river/piv/dd/dd15"
+folder: "shift_30"
+
+omega: 0.1
+Omega_t: 0.1
+spinup_min: -0.721
+framegap: 4
+brightness_threshold: 36
+pivc: PIVC4x
+
+subtract_background: False
+
+topology:
+  series:
+    str_subset: "i:i+5:4"
+    ind_start: 25
+    ind_step: 24
+    ind_stop: 73564
+  mask:
+    strcrop: "180:1500, 920:2920"
+  piv0:
+    shape_crop_im0: [ 25,100 ]
+  fix:
+    correl_min: 0
+    threshold_diff_neighbour: 30
+  preproc:
+    im2im: piv_tools.preproc.ShiftAndMask
+    args_init: [-30, 25, 24, "dd15"]
+  multipass:
+    number: 1
+
+
+
+
